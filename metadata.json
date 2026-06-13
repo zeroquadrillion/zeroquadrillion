@@ -1,0 +1,6 @@
+{
+  "name": "teraforma.ai",
+  "description": "A highly intelligent, cinematic corporate platform for ZEROQUADRILLION, a futuristic internet holding company focused on advanced software products, media networks like STREETREVIEW, and distributed AI infrastructure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
